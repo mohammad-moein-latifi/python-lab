@@ -219,6 +219,14 @@ Projects in this repository focus on practical development, experimenting with i
         Analyze user login activity, count unique users, identify single-login and frequent users, and calculate time intervals between consecutive logins.
       </td>
     </tr>
+    <tr>
+      <td>
+        📝 <a href="./notes-manager/">Notes Manager</a>
+      </td>
+      <td>
+        Create, save, view, and edit personal notes in individual text files with multiline content     and UTF-8 support.
+      </td>
+    </tr>
   </tbody>
 </table>
 
