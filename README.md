@@ -227,6 +227,14 @@ Projects in this repository focus on practical development, experimenting with i
         Create, save, view, and edit personal notes in individual text files with multiline content     and UTF-8 support.
       </td>
     </tr>
+    <tr>
+      <td>
+        📋  <a href="./log-analyzer/">Log Analyzer</a>
+      </td>
+      <td>
+        Manage and analyze structured log files, validate entries, generate date-based statistics, and export error records.
+      </td>
+    </tr>
   </tbody>
 </table>
 
